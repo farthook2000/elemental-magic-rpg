@@ -1,0 +1,16 @@
+[global]
+config_version=4
+
+[project]
+godot_version="4.0"
+name="elemental-magic-rpg"
+main_scene="res://scenes/Main.tscn"
+
+[rendering]
+vulkan_enabled=false
+
+[networking]
+enabled=true
+
+[filesystem]
+file_system="res://"
